@@ -1,0 +1,600 @@
+customer_id,recency,frequency,monetary,r_score,f_score,m_score,RFM_score,RFM_total,segment,top_20pct_customer
+1,176,32,118.68,1,5,4,154,10,At Risk (high value),False
+2,175,27,128.73,3,3,4,334,10,Potential Loyalist,False
+3,176,26,135.74,1,3,5,135,9,At Risk,True
+4,176,22,81.78,1,1,1,111,3,Lost,False
+5,1,38,144.62,4,5,5,455,14,Champions,True
+6,176,28,93.72,1,3,2,132,6,At Risk,False
+7,178,33,151.67,1,5,5,155,11,At Risk (high value),True
+8,176,24,92.76,1,2,2,122,5,At Risk,False
+9,1,23,89.77,4,1,1,411,6,New / Promising,False
+10,176,25,99.75,1,2,2,122,5,At Risk,False
+11,1,24,106.76,4,2,3,423,9,New / Promising,False
+12,175,28,103.72,3,3,2,332,8,Potential Loyalist,False
+13,176,27,131.73,1,3,4,134,8,At Risk,False
+14,1,28,117.72,4,3,4,434,11,Potential Loyalist,False
+15,1,32,134.68,4,5,5,455,14,Champions,True
+16,178,28,118.72,1,3,4,134,8,At Risk,False
+17,176,21,98.79,1,1,2,112,4,Lost,False
+18,179,22,91.78,1,1,2,112,4,Lost,False
+19,176,24,125.76,1,2,4,124,7,At Risk,False
+20,176,30,115.7,1,4,3,143,8,At Risk (high value),False
+21,1,35,155.65,4,5,5,455,14,Champions,True
+22,1,22,113.78,4,1,3,413,8,New / Promising,False
+23,1,30,119.7,4,4,4,444,12,Champions,False
+24,176,25,95.75,1,2,2,122,5,At Risk,False
+25,175,29,115.71,3,4,3,343,10,Loyal,False
+26,176,34,152.66,1,5,5,155,11,At Risk (high value),True
+27,177,31,126.69,1,4,4,144,9,At Risk (high value),False
+28,1,32,111.68,4,5,3,453,12,Champions,False
+29,1,36,140.64,4,5,5,455,14,Champions,True
+30,175,34,123.66,3,5,4,354,12,Loyal,False
+31,176,26,104.74,1,3,3,133,7,At Risk,False
+32,177,29,127.71,1,4,4,144,9,At Risk (high value),False
+33,1,21,91.79,4,1,2,412,7,New / Promising,False
+34,177,24,89.76,1,2,1,121,4,At Risk,False
+35,177,32,129.68,1,5,4,154,10,At Risk (high value),False
+36,176,27,92.73,1,3,2,132,6,At Risk,False
+37,175,23,95.77,3,2,2,322,7,Potential Loyalist,False
+38,176,34,127.66,1,5,4,154,10,At Risk (high value),False
+39,177,29,141.71,1,4,5,145,10,At Risk (high value),True
+40,176,27,110.73,1,3,3,133,7,At Risk,False
+41,1,25,118.75,4,2,4,424,10,New / Promising,False
+42,1,30,117.7,4,4,4,444,12,Champions,False
+43,1,24,99.76,4,2,2,422,8,New / Promising,False
+44,1,26,114.74,4,3,3,433,10,Potential Loyalist,False
+45,175,27,127.73,3,3,4,334,10,Potential Loyalist,False
+46,176,34,142.66,1,5,5,155,11,At Risk (high value),True
+47,175,22,108.78,3,1,3,313,7,Needs Attention,False
+48,176,17,76.83,1,1,1,111,3,Lost,False
+49,177,28,130.72,1,3,4,134,8,At Risk,False
+50,175,35,169.65,3,5,5,355,13,Loyal,True
+51,177,33,138.67,1,5,5,155,11,At Risk (high value),True
+52,1,29,107.71,4,4,3,443,11,Champions,False
+53,1,30,115.7,4,4,3,443,11,Champions,False
+54,176,29,128.71,1,4,4,144,9,At Risk (high value),False
+55,176,22,100.78,1,1,2,112,4,Lost,False
+56,1,30,135.7,4,4,5,445,13,Champions,True
+57,175,28,114.72,3,3,3,333,9,Potential Loyalist,False
+58,1,27,115.73,4,3,3,433,10,Potential Loyalist,False
+59,175,27,133.73,3,3,5,335,11,Potential Loyalist,True
+60,1,25,98.75,4,2,2,422,8,New / Promising,False
+61,176,14,58.86,1,1,1,111,3,Lost,False
+62,176,23,84.77,1,2,1,121,4,At Risk,False
+63,176,25,112.75,2,2,3,223,7,At Risk,False
+64,1,33,100.67,4,5,2,452,11,Champions,False
+65,178,22,103.78,1,1,2,112,4,Lost,False
+66,176,34,144.66,2,5,5,255,12,At Risk (high value),True
+67,177,22,99.78,1,1,2,112,4,Lost,False
+68,176,22,94.78,2,1,2,212,5,Lost,False
+69,1,25,96.75,4,2,2,422,8,New / Promising,False
+70,176,18,80.82,2,1,1,211,4,Lost,False
+71,175,30,129.7,3,4,4,344,11,Loyal,False
+72,177,30,99.7,1,4,2,142,7,At Risk (high value),False
+73,1,24,97.76,4,2,2,422,8,New / Promising,False
+74,175,27,103.73,3,3,2,332,8,Potential Loyalist,False
+75,1,41,155.59,4,5,5,455,14,Champions,True
+76,176,23,77.77,2,2,1,221,5,At Risk,False
+77,176,28,100.72,2,3,2,232,7,At Risk,False
+78,175,31,141.69,3,4,5,345,12,Loyal,True
+79,178,22,84.78,1,1,1,111,3,Lost,False
+80,1,30,137.7,4,4,5,445,13,Champions,True
+81,175,22,93.78,3,1,2,312,6,Needs Attention,False
+82,176,26,130.74,2,3,4,234,9,At Risk,False
+83,1,25,101.75,4,2,2,422,8,New / Promising,False
+84,176,33,141.67,2,5,5,255,12,At Risk (high value),True
+85,179,23,87.77,1,2,1,121,4,At Risk,False
+86,175,33,148.67,3,5,5,355,13,Loyal,True
+87,1,30,145.7,4,4,5,445,13,Champions,True
+88,175,21,87.79,3,1,1,311,5,Needs Attention,False
+89,175,32,134.68,3,5,5,355,13,Loyal,True
+90,176,28,110.72,2,3,3,233,8,At Risk,False
+91,1,35,113.65,4,5,3,453,12,Champions,False
+92,177,28,133.72,1,3,5,135,9,At Risk,True
+93,175,23,91.77,3,2,2,322,7,Potential Loyalist,False
+94,1,21,79.79,4,1,1,411,6,New / Promising,False
+95,178,18,77.82,1,1,1,111,3,Lost,False
+96,175,27,105.73,3,3,3,333,9,Potential Loyalist,False
+97,177,18,58.82,1,1,1,111,3,Lost,False
+98,176,25,106.75,2,2,3,223,7,At Risk,False
+99,1,24,91.76,4,2,1,421,7,New / Promising,False
+100,1,24,102.76,4,2,2,422,8,New / Promising,False
+101,1,24,96.76,4,2,2,422,8,New / Promising,False
+102,175,33,137.67,3,5,5,355,13,Loyal,True
+103,175,31,146.69,3,4,5,345,12,Loyal,True
+104,176,24,92.76,2,2,2,222,6,At Risk,False
+105,176,26,120.74,2,3,4,234,9,At Risk,False
+106,177,23,100.77,1,2,2,122,5,At Risk,False
+107,1,30,126.7,4,4,4,444,12,Champions,False
+108,1,30,132.7,4,4,4,444,12,Champions,False
+109,176,26,107.74,2,3,3,233,8,At Risk,False
+110,176,14,59.86,2,1,1,211,4,Lost,False
+111,1,26,97.74,4,3,2,432,9,Potential Loyalist,False
+112,176,30,133.7,2,4,4,244,10,At Risk (high value),False
+113,176,29,113.71,2,4,3,243,9,At Risk (high value),False
+114,1,33,139.67,4,5,5,455,14,Champions,True
+115,1,30,91.7,4,4,1,441,9,Champions,False
+116,177,27,111.73,1,3,3,133,7,At Risk,False
+117,176,19,71.81,2,1,1,211,4,Lost,False
+118,176,21,82.79,2,1,1,211,4,Lost,False
+119,175,34,153.66,3,5,5,355,13,Loyal,True
+120,1,32,143.68,4,5,5,455,14,Champions,True
+121,175,26,109.74,3,3,3,333,9,Potential Loyalist,False
+122,177,32,126.68,1,5,4,154,10,At Risk (high value),False
+123,176,24,100.76,2,2,2,222,6,At Risk,False
+124,175,18,73.82,3,1,1,311,5,Needs Attention,False
+125,177,32,135.68,1,5,5,155,11,At Risk (high value),True
+126,175,28,117.72,3,3,4,334,10,Potential Loyalist,False
+127,176,24,107.76,2,2,3,223,7,At Risk,False
+128,175,32,127.68,3,5,4,354,12,Loyal,False
+129,177,34,124.66,1,5,4,154,10,At Risk (high value),False
+130,176,24,93.76,2,2,2,222,6,At Risk,False
+131,175,30,128.7,3,4,4,344,11,Loyal,False
+132,175,28,95.72,3,3,2,332,8,Potential Loyalist,False
+133,175,27,98.73,3,3,2,332,8,Potential Loyalist,False
+134,175,23,94.77,3,2,2,322,7,Potential Loyalist,False
+135,1,30,110.7,5,4,3,543,12,Champions,False
+136,176,15,62.85,2,1,1,211,4,Lost,False
+137,175,39,194.61,3,5,5,355,13,Loyal,True
+138,176,34,110.66,2,5,3,253,10,At Risk (high value),False
+139,176,27,113.73,2,3,3,233,8,At Risk,False
+140,175,18,83.82,3,1,1,311,5,Needs Attention,False
+141,175,32,130.68,3,5,4,354,12,Loyal,False
+142,1,26,94.74,5,3,2,532,10,Potential Loyalist,False
+143,175,22,89.78,3,1,1,311,5,Needs Attention,False
+144,176,42,195.58,2,5,5,255,12,At Risk (high value),True
+145,178,28,108.72,1,3,3,133,7,At Risk,False
+146,175,29,139.71,3,4,5,345,12,Loyal,True
+147,175,34,127.66,3,5,4,354,12,Loyal,False
+148,176,46,216.54,2,5,5,255,12,At Risk (high value),True
+149,176,26,121.74,2,3,4,234,9,At Risk,False
+150,177,25,105.75,1,2,3,123,6,At Risk,False
+151,175,27,92.73,3,3,2,332,8,Potential Loyalist,False
+152,1,21,83.79,5,1,1,511,7,New / Promising,False
+153,176,24,94.76,2,2,2,222,6,At Risk,False
+154,176,30,130.7,2,4,4,244,10,At Risk (high value),False
+155,1,25,109.75,5,2,3,523,10,New / Promising,False
+156,176,25,101.75,2,2,2,222,6,At Risk,False
+157,177,31,113.69,1,4,3,143,8,At Risk (high value),False
+158,176,32,126.68,2,5,4,254,11,At Risk (high value),False
+159,176,21,68.79,2,1,1,211,4,Lost,False
+160,175,27,106.73,3,3,3,333,9,Potential Loyalist,False
+161,176,30,112.7,2,4,3,243,9,At Risk (high value),False
+162,1,20,71.8,5,1,1,511,7,New / Promising,False
+163,1,29,122.71,5,4,4,544,13,Champions,False
+164,179,16,66.84,1,1,1,111,3,Lost,False
+165,175,21,86.79,3,1,1,311,5,Needs Attention,False
+166,176,28,123.72,2,3,4,234,9,At Risk,False
+167,175,32,119.68,3,5,4,354,12,Loyal,False
+168,1,34,135.66,5,5,5,555,15,Champions,True
+169,176,22,95.78,2,1,2,212,5,Lost,False
+170,176,26,119.74,2,3,4,234,9,At Risk,False
+171,176,26,114.74,2,3,3,233,8,At Risk,False
+172,175,33,145.67,3,5,5,355,13,Loyal,True
+173,175,29,119.71,3,4,4,344,11,Loyal,False
+174,175,21,92.79,3,1,2,312,6,Needs Attention,False
+175,1,24,98.76,5,2,2,522,9,New / Promising,False
+176,175,37,173.63,3,5,5,355,13,Loyal,True
+177,177,23,71.77,1,2,1,121,4,At Risk,False
+178,1,39,194.61,5,5,5,555,15,Champions,True
+179,175,29,133.71,3,4,4,344,11,Loyal,False
+180,1,23,98.77,5,2,2,522,9,New / Promising,False
+181,1,34,174.66,5,5,5,555,15,Champions,True
+182,177,26,97.74,1,3,2,132,6,At Risk,False
+183,179,23,76.77,1,2,1,121,4,At Risk,False
+184,176,23,90.77,2,2,1,221,5,At Risk,False
+185,178,23,84.77,1,2,1,121,4,At Risk,False
+186,1,31,114.69,5,4,3,543,12,Champions,False
+187,175,28,159.72,3,3,5,335,11,Potential Loyalist,True
+188,1,25,92.75,5,2,2,522,9,New / Promising,False
+189,175,22,93.78,3,1,2,312,6,Needs Attention,False
+190,1,27,110.73,5,3,3,533,11,Potential Loyalist,False
+191,1,20,74.8,5,1,1,511,7,New / Promising,False
+192,1,23,99.77,5,2,2,522,9,New / Promising,False
+193,1,25,109.75,5,2,3,523,10,New / Promising,False
+194,175,18,87.82,3,1,1,311,5,Needs Attention,False
+195,175,19,86.81,3,1,1,311,5,Needs Attention,False
+196,175,35,151.65,3,5,5,355,13,Loyal,True
+197,176,40,154.6,2,5,5,255,12,At Risk (high value),True
+198,176,37,141.63,2,5,5,255,12,At Risk (high value),True
+199,1,25,103.75,5,2,2,522,9,New / Promising,False
+200,1,27,136.73,5,3,5,535,13,Potential Loyalist,True
+201,175,25,108.75,3,2,3,323,8,Potential Loyalist,False
+202,176,26,103.74,2,3,2,232,7,At Risk,False
+203,175,20,88.8,3,1,1,311,5,Needs Attention,False
+204,176,35,147.65,2,5,5,255,12,At Risk (high value),True
+205,176,18,80.82,2,1,1,211,4,Lost,False
+206,176,27,126.73,2,3,4,234,9,At Risk,False
+207,176,34,137.66,2,5,5,255,12,At Risk (high value),True
+208,1,26,91.74,5,3,1,531,9,Potential Loyalist,False
+209,176,32,161.68,2,5,5,255,12,At Risk (high value),True
+210,175,31,137.69,3,4,5,345,12,Loyal,True
+211,1,34,151.66,5,5,5,555,15,Champions,True
+212,175,20,91.8,4,1,2,412,7,New / Promising,False
+213,1,28,111.72,5,3,3,533,11,Potential Loyalist,False
+214,1,31,116.69,5,4,3,543,12,Champions,False
+215,1,26,91.74,5,3,1,531,9,Potential Loyalist,False
+216,1,23,95.77,5,2,2,522,9,New / Promising,False
+217,176,23,98.77,2,2,2,222,6,At Risk,False
+218,176,18,67.82,2,1,1,211,4,Lost,False
+219,1,26,101.74,5,3,2,532,10,Potential Loyalist,False
+220,176,27,114.73,2,3,3,233,8,At Risk,False
+221,177,28,132.72,1,4,4,144,9,At Risk (high value),False
+222,178,21,91.79,1,1,2,112,4,Lost,False
+223,176,17,80.83,2,1,1,211,4,Lost,False
+224,175,22,76.78,4,1,1,411,6,New / Promising,False
+225,178,26,120.74,1,3,4,134,8,At Risk,False
+226,175,21,87.79,4,1,1,411,6,New / Promising,False
+227,1,24,87.76,5,2,1,521,8,New / Promising,False
+228,1,27,92.73,5,3,2,532,10,Potential Loyalist,False
+229,1,25,93.75,5,2,2,522,9,New / Promising,False
+230,178,33,124.67,1,5,4,154,10,At Risk (high value),False
+231,176,26,110.74,2,3,3,233,8,At Risk,False
+232,176,25,95.75,2,2,2,222,6,At Risk,False
+233,176,23,89.77,2,2,1,221,5,At Risk,False
+234,1,26,111.74,5,3,3,533,11,Potential Loyalist,False
+235,177,25,93.75,1,2,2,122,5,At Risk,False
+236,1,42,175.58,5,5,5,555,15,Champions,True
+237,175,33,144.67,4,5,5,455,14,Champions,True
+238,176,21,94.79,2,1,2,212,5,Lost,False
+239,178,34,142.66,1,5,5,155,11,At Risk (high value),True
+240,176,26,117.74,2,3,4,234,9,At Risk,False
+241,176,34,122.66,2,5,4,254,11,At Risk (high value),False
+242,177,32,140.68,1,5,5,155,11,At Risk (high value),True
+243,177,24,82.76,1,2,1,121,4,At Risk,False
+244,1,32,129.68,5,5,4,554,14,Champions,False
+245,1,32,132.68,5,5,4,554,14,Champions,False
+246,176,23,107.77,2,2,3,223,7,At Risk,False
+247,176,22,104.78,2,1,3,213,6,Lost,False
+248,177,15,50.85,1,1,1,111,3,Lost,False
+249,177,23,107.77,1,2,3,123,6,At Risk,False
+250,176,20,73.8,2,1,1,211,4,Lost,False
+251,1,31,120.69,5,4,4,544,13,Champions,False
+252,1,22,64.78,5,1,1,511,7,New / Promising,False
+253,176,29,127.71,2,4,4,244,10,At Risk (high value),False
+254,176,32,116.68,2,5,3,253,10,At Risk (high value),False
+255,177,18,70.82,1,1,1,111,3,Lost,False
+256,175,30,112.7,4,4,3,443,11,Champions,False
+257,175,37,151.63,4,5,5,455,14,Champions,True
+258,177,24,110.76,1,2,3,123,6,At Risk,False
+259,176,32,168.68,2,5,5,255,12,At Risk (high value),True
+260,177,31,122.69,1,4,4,144,9,At Risk (high value),False
+261,176,26,107.74,2,3,3,233,8,At Risk,False
+262,175,28,119.72,4,4,4,444,12,Champions,False
+263,1,29,122.71,5,4,4,544,13,Champions,False
+264,1,25,98.75,5,2,2,522,9,New / Promising,False
+265,177,29,133.71,1,4,5,145,10,At Risk (high value),True
+266,176,28,118.72,2,4,4,244,10,At Risk (high value),False
+267,1,36,159.64,5,5,5,555,15,Champions,True
+268,176,29,123.71,2,4,4,244,10,At Risk (high value),False
+269,1,30,129.7,5,4,4,544,13,Champions,False
+270,176,25,104.75,2,2,3,223,7,At Risk,False
+271,176,18,68.82,2,1,1,211,4,Lost,False
+272,178,20,98.8,1,1,2,112,4,Lost,False
+273,176,35,157.65,2,5,5,255,12,At Risk (high value),True
+274,1,35,152.65,5,5,5,555,15,Champions,True
+275,176,30,108.7,2,4,3,243,9,At Risk (high value),False
+276,175,28,122.72,4,4,4,444,12,Champions,False
+277,176,32,144.68,2,5,5,255,12,At Risk (high value),True
+278,175,26,88.74,4,3,1,431,8,Potential Loyalist,False
+279,1,31,135.69,5,4,5,545,14,Champions,True
+280,175,27,118.73,4,3,4,434,11,Potential Loyalist,False
+281,178,14,50.86,1,1,1,111,3,Lost,False
+282,1,27,103.73,5,3,2,532,10,Potential Loyalist,False
+283,175,28,86.72,4,4,1,441,9,Champions,False
+284,1,28,126.72,5,4,4,544,13,Champions,False
+285,176,26,135.74,2,3,5,235,10,At Risk,True
+286,176,27,117.73,2,3,4,234,9,At Risk,False
+287,1,29,115.71,5,4,3,543,12,Champions,False
+288,177,24,80.76,1,2,1,121,4,At Risk,False
+289,177,30,142.7,1,4,5,145,10,At Risk (high value),True
+290,179,28,109.72,1,4,3,143,8,At Risk (high value),False
+291,176,23,95.77,2,2,2,222,6,At Risk,False
+292,177,27,118.73,1,3,4,134,8,At Risk,False
+293,176,31,158.69,2,4,5,245,11,At Risk (high value),True
+294,175,26,113.74,4,3,3,433,10,Potential Loyalist,False
+295,1,38,162.62,5,5,5,555,15,Champions,True
+296,1,30,129.7,5,4,4,544,13,Champions,False
+297,176,33,128.67,2,5,4,254,11,At Risk (high value),False
+298,176,26,101.74,2,3,2,232,7,At Risk,False
+299,177,30,131.7,1,4,4,144,9,At Risk (high value),False
+300,1,31,137.69,5,4,5,545,14,Champions,True
+301,176,21,92.79,2,1,2,212,5,Lost,False
+302,175,29,127.71,4,4,4,444,12,Champions,False
+303,176,26,100.74,2,3,2,232,7,At Risk,False
+304,177,26,115.74,1,3,3,133,7,At Risk,False
+305,176,25,109.75,2,2,3,223,7,At Risk,False
+306,175,32,138.68,4,5,5,455,14,Champions,True
+307,176,30,134.7,2,4,5,245,11,At Risk (high value),True
+308,176,25,105.75,2,2,3,223,7,At Risk,False
+309,176,31,147.69,2,4,5,245,11,At Risk (high value),True
+310,177,20,97.8,1,1,2,112,4,Lost,False
+311,175,23,120.77,4,2,4,424,10,New / Promising,False
+312,175,26,104.74,4,3,3,433,10,Potential Loyalist,False
+313,176,23,89.77,2,2,1,221,5,At Risk,False
+314,175,33,131.67,4,5,4,454,13,Champions,False
+315,1,17,84.83,5,1,1,511,7,New / Promising,False
+316,175,29,132.71,4,4,4,444,12,Champions,False
+317,1,28,114.72,5,4,3,543,12,Champions,False
+318,178,12,52.88,1,1,1,111,3,Lost,False
+319,176,30,132.7,2,4,4,244,10,At Risk (high value),False
+320,176,20,71.8,2,1,1,211,4,Lost,False
+321,175,22,116.78,4,1,4,414,9,New / Promising,False
+322,176,28,128.72,2,4,4,244,10,At Risk (high value),False
+323,176,31,114.69,2,4,3,243,9,At Risk (high value),False
+324,1,25,103.75,5,2,2,522,9,New / Promising,False
+325,177,22,91.78,1,1,2,112,4,Lost,False
+326,180,25,96.75,1,2,2,122,5,At Risk,False
+327,1,26,112.74,5,3,3,533,11,Potential Loyalist,False
+328,175,23,90.77,4,2,1,421,7,New / Promising,False
+329,176,32,127.68,2,5,4,254,11,At Risk (high value),False
+330,1,25,94.75,5,2,2,522,9,New / Promising,False
+331,176,27,122.73,2,3,4,234,9,At Risk,False
+332,176,28,118.72,2,4,4,244,10,At Risk (high value),False
+333,176,27,109.73,2,3,3,233,8,At Risk,False
+334,1,30,135.7,5,4,5,545,14,Champions,True
+335,1,23,78.77,5,2,1,521,8,New / Promising,False
+336,1,30,119.7,5,4,4,544,13,Champions,False
+337,1,29,143.71,5,4,5,545,14,Champions,True
+338,176,28,114.72,2,4,3,243,9,At Risk (high value),False
+339,177,30,127.7,1,4,4,144,9,At Risk (high value),False
+340,176,31,119.69,2,5,4,254,11,At Risk (high value),False
+341,175,23,106.77,4,2,3,423,9,New / Promising,False
+342,175,32,130.68,4,5,4,454,13,Champions,False
+343,175,25,114.75,4,2,3,423,9,New / Promising,False
+344,176,18,73.82,2,1,1,211,4,Lost,False
+345,176,23,106.77,2,2,3,223,7,At Risk,False
+346,176,32,155.68,2,5,5,255,12,At Risk (high value),True
+347,176,30,142.7,2,4,5,245,11,At Risk (high value),True
+348,175,36,146.64,4,5,5,455,14,Champions,True
+349,1,29,138.71,5,4,5,545,14,Champions,True
+350,176,23,73.77,2,2,1,221,5,At Risk,False
+351,176,24,89.76,2,2,1,221,5,At Risk,False
+352,1,23,99.77,5,2,2,522,9,New / Promising,False
+353,176,18,72.82,2,1,1,211,4,Lost,False
+354,1,36,129.64,5,5,4,554,14,Champions,False
+355,1,20,72.8,5,1,1,511,7,New / Promising,False
+356,176,30,121.7,2,4,4,244,10,At Risk (high value),False
+357,175,26,89.74,4,3,1,431,8,Potential Loyalist,False
+358,178,21,80.79,1,1,1,111,3,Lost,False
+359,1,25,101.75,5,2,2,522,9,New / Promising,False
+360,176,34,150.66,2,5,5,255,12,At Risk (high value),True
+361,1,31,100.69,5,5,2,552,12,Champions,False
+362,177,32,145.68,1,5,5,155,11,At Risk (high value),True
+363,176,29,143.71,2,4,5,245,11,At Risk (high value),True
+364,176,23,95.77,2,2,2,222,6,At Risk,False
+365,178,23,103.77,1,2,2,122,5,At Risk,False
+366,1,37,152.63,5,5,5,555,15,Champions,True
+367,178,22,101.78,1,1,2,112,4,Lost,False
+368,176,35,157.65,2,5,5,255,12,At Risk (high value),True
+369,1,25,88.75,5,2,1,521,8,New / Promising,False
+370,175,19,70.81,4,1,1,411,6,New / Promising,False
+371,176,35,149.65,2,5,5,255,12,At Risk (high value),True
+372,176,34,158.66,2,5,5,255,12,At Risk (high value),True
+373,1,35,161.65,5,5,5,555,15,Champions,True
+374,1,28,103.72,5,4,2,542,11,Champions,False
+375,176,24,110.76,2,2,3,223,7,At Risk,False
+376,176,28,110.72,2,4,3,243,9,At Risk (high value),False
+377,175,26,93.74,4,3,2,432,9,Potential Loyalist,False
+378,177,19,71.81,1,1,1,111,3,Lost,False
+379,175,23,106.77,4,2,3,423,9,New / Promising,False
+380,176,36,136.64,2,5,5,255,12,At Risk (high value),True
+381,176,35,106.65,2,5,3,253,10,At Risk (high value),False
+382,175,24,91.76,4,2,1,421,7,New / Promising,False
+383,175,27,103.73,4,3,2,432,9,Potential Loyalist,False
+384,176,25,89.75,2,2,1,221,5,At Risk,False
+385,176,26,101.74,2,3,2,232,7,At Risk,False
+386,175,29,117.71,4,4,4,444,12,Champions,False
+387,177,26,101.74,1,3,2,132,6,At Risk,False
+388,1,30,124.7,5,4,4,544,13,Champions,False
+389,175,26,124.74,4,3,4,434,11,Potential Loyalist,False
+390,176,33,152.67,2,5,5,255,12,At Risk (high value),True
+391,178,30,104.7,1,4,3,143,8,At Risk (high value),False
+392,178,23,91.77,1,2,2,122,5,At Risk,False
+393,175,31,121.69,4,5,4,454,13,Champions,False
+394,1,22,84.78,5,1,1,511,7,New / Promising,False
+395,175,19,57.81,4,1,1,411,6,New / Promising,False
+396,176,27,111.73,2,3,3,233,8,At Risk,False
+397,177,29,105.71,1,4,3,143,8,At Risk (high value),False
+398,176,16,78.84,2,1,1,211,4,Lost,False
+399,176,21,91.79,2,1,2,212,5,Lost,False
+400,175,28,124.72,4,4,4,444,12,Champions,False
+401,175,21,73.79,4,1,1,411,6,New / Promising,False
+402,176,20,79.8,2,1,1,211,4,Lost,False
+403,176,35,166.65,2,5,5,255,12,At Risk (high value),True
+404,176,30,139.7,2,4,5,245,11,At Risk (high value),True
+405,1,32,109.68,5,5,3,553,13,Champions,False
+406,177,32,122.68,1,5,4,154,10,At Risk (high value),False
+407,176,27,112.73,3,3,3,333,9,Potential Loyalist,False
+408,176,30,116.7,3,4,4,344,11,Loyal,False
+409,177,23,104.77,1,2,3,123,6,At Risk,False
+410,1,38,167.62,5,5,5,555,15,Champions,True
+411,1,26,80.74,5,3,1,531,9,Potential Loyalist,False
+412,1,21,85.79,5,1,1,511,7,New / Promising,False
+413,176,21,75.79,3,1,1,311,5,Needs Attention,False
+414,176,25,105.75,3,2,3,323,8,Potential Loyalist,False
+415,175,23,93.77,4,2,2,422,8,New / Promising,False
+416,176,31,121.69,3,5,4,354,12,Loyal,False
+417,1,25,110.75,5,2,3,523,10,New / Promising,False
+418,175,30,107.7,4,4,3,443,11,Champions,False
+419,176,25,89.75,3,2,1,321,6,Potential Loyalist,False
+420,176,21,79.79,3,1,1,311,5,Needs Attention,False
+421,1,27,119.73,5,3,4,534,12,Potential Loyalist,False
+422,1,26,97.74,5,3,2,532,10,Potential Loyalist,False
+423,176,26,120.74,3,3,4,334,10,Potential Loyalist,False
+424,1,30,110.7,5,4,3,543,12,Champions,False
+425,175,26,104.74,4,3,3,433,10,Potential Loyalist,False
+426,177,27,126.73,1,3,4,134,8,At Risk,False
+427,176,24,114.76,3,2,3,323,8,Potential Loyalist,False
+428,182,20,78.8,1,1,1,111,3,Lost,False
+429,178,21,105.79,1,1,3,113,5,Lost,False
+430,177,22,79.78,1,1,1,111,3,Lost,False
+431,1,23,95.77,5,2,2,522,9,New / Promising,False
+432,176,23,116.77,3,2,4,324,9,Potential Loyalist,False
+433,176,25,133.75,3,2,5,325,10,Potential Loyalist,True
+434,176,27,128.73,3,3,4,334,10,Potential Loyalist,False
+435,177,25,91.75,1,2,1,121,4,At Risk,False
+436,176,30,144.7,3,4,5,345,12,Loyal,True
+437,177,23,99.77,1,2,2,122,5,At Risk,False
+438,1,33,134.67,5,5,5,555,15,Champions,True
+439,175,36,151.64,4,5,5,455,14,Champions,True
+440,1,22,88.78,5,1,1,511,7,New / Promising,False
+441,1,28,112.72,5,4,3,543,12,Champions,False
+442,176,32,118.68,3,5,4,354,12,Loyal,False
+443,176,22,98.78,3,1,2,312,6,Needs Attention,False
+444,176,30,115.7,3,4,3,343,10,Loyal,False
+445,175,26,102.74,4,3,2,432,9,Potential Loyalist,False
+446,175,31,116.69,4,5,4,454,13,Champions,False
+447,175,29,113.71,4,4,3,443,11,Champions,False
+448,1,29,135.71,5,4,5,545,14,Champions,True
+449,177,20,99.8,1,1,2,112,4,Lost,False
+450,1,26,89.74,5,3,1,531,9,Potential Loyalist,False
+451,176,33,128.67,3,5,4,354,12,Loyal,False
+452,1,32,107.68,5,5,3,553,13,Champions,False
+453,176,23,111.77,3,2,3,323,8,Potential Loyalist,False
+454,176,33,151.67,3,5,5,355,13,Loyal,True
+455,176,24,87.76,3,2,1,321,6,Potential Loyalist,False
+456,175,25,100.75,4,2,2,422,8,New / Promising,False
+457,1,28,114.72,5,4,3,543,12,Champions,False
+458,176,19,66.81,3,1,1,311,5,Needs Attention,False
+459,176,38,186.62,3,5,5,355,13,Loyal,True
+460,175,25,109.75,4,2,3,423,9,New / Promising,False
+461,176,28,97.72,3,4,2,342,9,Loyal,False
+462,175,33,159.67,4,5,5,455,14,Champions,True
+463,177,25,91.75,1,2,1,121,4,At Risk,False
+464,175,16,73.84,4,1,1,411,6,New / Promising,False
+465,175,17,69.83,4,1,1,411,6,New / Promising,False
+466,175,23,104.77,4,2,3,423,9,New / Promising,False
+467,175,29,139.71,4,4,5,445,13,Champions,True
+468,175,39,175.61,4,5,5,455,14,Champions,True
+469,175,40,177.6,4,5,5,455,14,Champions,True
+470,178,32,160.68,1,5,5,155,11,At Risk (high value),True
+471,176,27,109.73,3,3,3,333,9,Potential Loyalist,False
+472,1,30,141.7,5,4,5,545,14,Champions,True
+473,175,34,134.66,4,5,5,455,14,Champions,True
+474,1,26,100.74,5,3,2,532,10,Potential Loyalist,False
+475,176,24,103.76,3,2,2,322,7,Potential Loyalist,False
+476,1,22,95.78,5,1,2,512,8,New / Promising,False
+477,175,22,109.78,4,1,3,413,8,New / Promising,False
+478,176,19,86.81,3,1,1,311,5,Needs Attention,False
+479,1,31,146.69,5,5,5,555,15,Champions,True
+480,176,22,101.78,3,1,2,312,6,Needs Attention,False
+481,177,29,115.71,1,4,3,143,8,At Risk (high value),False
+482,175,29,138.71,4,4,5,445,13,Champions,True
+483,180,18,88.82,1,1,1,111,3,Lost,False
+484,175,30,139.7,4,4,5,445,13,Champions,True
+485,180,29,115.71,1,4,3,143,8,At Risk (high value),False
+486,178,26,113.74,1,3,3,133,7,At Risk,False
+487,176,26,119.74,3,3,4,334,10,Potential Loyalist,False
+488,176,22,95.78,3,1,2,312,6,Needs Attention,False
+489,175,21,99.79,4,1,2,412,7,New / Promising,False
+490,176,24,117.76,3,2,4,324,9,Potential Loyalist,False
+491,176,27,124.73,3,3,4,334,10,Potential Loyalist,False
+492,175,16,65.84,4,1,1,411,6,New / Promising,False
+493,1,23,112.77,5,2,3,523,10,New / Promising,False
+494,176,31,140.69,3,5,5,355,13,Loyal,True
+495,1,26,120.74,5,3,4,534,12,Potential Loyalist,False
+496,1,21,88.79,5,1,1,511,7,New / Promising,False
+497,1,28,129.72,5,4,4,544,13,Champions,False
+498,180,27,97.73,1,3,2,132,6,At Risk,False
+499,176,30,123.7,3,4,4,344,11,Loyal,False
+500,175,28,115.72,4,4,3,443,11,Champions,False
+501,176,21,89.79,3,1,1,311,5,Needs Attention,False
+502,175,34,138.66,4,5,5,455,14,Champions,True
+503,176,32,115.68,3,5,3,353,11,Loyal,False
+504,175,28,133.72,4,4,5,445,13,Champions,True
+505,1,21,97.79,5,1,2,512,8,New / Promising,False
+506,176,35,152.65,3,5,5,355,13,Loyal,True
+507,176,25,95.75,3,2,2,322,7,Potential Loyalist,False
+508,1,25,127.75,5,2,4,524,11,New / Promising,False
+509,175,20,100.8,4,1,2,412,7,New / Promising,False
+510,177,26,122.74,1,3,4,134,8,At Risk,False
+511,176,24,99.76,3,2,2,322,7,Potential Loyalist,False
+512,1,26,115.74,5,3,3,533,11,Potential Loyalist,False
+513,176,31,148.69,3,5,5,355,13,Loyal,True
+514,176,22,74.78,3,1,1,311,5,Needs Attention,False
+515,176,28,126.72,3,4,4,344,11,Loyal,False
+516,1,26,98.74,5,3,2,532,10,Potential Loyalist,False
+517,176,25,105.75,3,2,3,323,8,Potential Loyalist,False
+518,176,26,111.74,3,3,3,333,9,Potential Loyalist,False
+519,176,23,103.77,3,2,2,322,7,Potential Loyalist,False
+520,175,32,134.68,4,5,5,455,14,Champions,True
+521,1,23,80.77,5,2,1,521,8,New / Promising,False
+522,175,33,167.67,4,5,5,455,14,Champions,True
+523,177,22,93.78,1,1,2,112,4,Lost,False
+524,176,19,87.81,3,1,1,311,5,Needs Attention,False
+525,1,19,74.81,5,1,1,511,7,New / Promising,False
+526,175,45,221.55,4,5,5,455,14,Champions,True
+527,1,24,81.76,5,2,1,521,8,New / Promising,False
+528,175,25,111.75,4,3,3,433,10,Potential Loyalist,False
+529,176,29,118.71,3,4,4,344,11,Loyal,False
+530,1,23,76.77,5,2,1,521,8,New / Promising,False
+531,176,25,118.75,3,3,4,334,10,Potential Loyalist,False
+532,1,32,152.68,5,5,5,555,15,Champions,True
+533,1,33,141.67,5,5,5,555,15,Champions,True
+534,1,24,88.76,5,2,1,521,8,New / Promising,False
+535,175,32,135.68,4,5,5,455,14,Champions,True
+536,175,25,117.75,4,3,4,434,11,Potential Loyalist,False
+537,1,25,103.75,5,3,2,532,10,Potential Loyalist,False
+538,176,29,117.71,3,4,4,344,11,Loyal,False
+539,176,22,90.78,3,1,1,311,5,Needs Attention,False
+540,175,24,112.76,4,2,3,423,9,New / Promising,False
+541,175,24,108.76,4,2,3,423,9,New / Promising,False
+542,177,18,94.82,1,1,2,112,4,Lost,False
+543,176,22,82.78,3,1,1,311,5,Needs Attention,False
+544,176,22,98.78,3,1,2,312,6,Needs Attention,False
+545,175,21,89.79,4,1,1,411,6,New / Promising,False
+546,176,25,103.75,3,3,2,332,8,Potential Loyalist,False
+547,177,23,99.77,1,2,2,122,5,At Risk,False
+548,1,19,79.81,5,1,1,511,7,New / Promising,False
+549,178,20,77.8,1,1,1,111,3,Lost,False
+550,1,32,159.68,5,5,5,555,15,Champions,True
+551,176,26,96.74,3,3,2,332,8,Potential Loyalist,False
+552,176,21,90.79,3,1,1,311,5,Needs Attention,False
+553,176,24,107.76,3,2,3,323,8,Potential Loyalist,False
+554,176,22,101.78,3,1,2,312,6,Needs Attention,False
+555,177,17,74.83,1,1,1,111,3,Lost,False
+556,176,21,83.79,3,1,1,311,5,Needs Attention,False
+557,1,24,73.76,5,2,1,521,8,New / Promising,False
+558,178,28,135.72,1,4,5,145,10,At Risk (high value),True
+559,175,28,110.72,4,4,3,443,11,Champions,False
+560,1,30,132.7,5,4,4,544,13,Champions,False
+561,1,27,96.73,5,3,2,532,10,Potential Loyalist,False
+562,175,25,109.75,4,3,3,433,10,Potential Loyalist,False
+563,175,29,110.71,4,4,3,443,11,Champions,False
+564,177,24,91.76,1,2,1,121,4,At Risk,False
+565,175,29,126.71,4,4,4,444,12,Champions,False
+566,178,34,141.66,1,5,5,155,11,At Risk (high value),True
+567,176,20,85.8,3,1,1,311,5,Needs Attention,False
+568,1,21,66.79,5,1,1,511,7,New / Promising,False
+569,175,32,134.68,4,5,5,455,14,Champions,True
+570,1,26,99.74,5,3,2,532,10,Potential Loyalist,False
+571,175,24,121.76,4,2,4,424,10,New / Promising,False
+572,179,25,108.75,1,3,3,133,7,At Risk,False
+573,180,29,120.71,1,4,4,144,9,At Risk (high value),False
+574,176,28,109.72,3,4,3,343,10,Loyal,False
+575,175,29,126.71,4,4,4,444,12,Champions,False
+576,1,34,139.66,5,5,5,555,15,Champions,True
+577,175,27,117.73,4,3,4,434,11,Potential Loyalist,False
+578,176,22,96.78,3,1,2,312,6,Needs Attention,False
+579,1,27,111.73,5,3,3,533,11,Potential Loyalist,False
+580,175,27,99.73,4,3,2,432,9,Potential Loyalist,False
+581,176,27,107.73,3,3,3,333,9,Potential Loyalist,False
+582,1,25,113.75,5,3,3,533,11,Potential Loyalist,False
+583,178,23,117.77,1,2,4,124,7,At Risk,False
+584,176,30,129.7,3,4,4,344,11,Loyal,False
+585,1,24,117.76,5,2,4,524,11,New / Promising,False
+586,176,19,64.81,3,1,1,311,5,Needs Attention,False
+587,1,26,108.74,5,3,3,533,11,Potential Loyalist,False
+588,176,29,115.71,3,4,3,343,10,Loyal,False
+589,175,28,129.72,4,4,4,444,12,Champions,False
+590,1,25,112.75,5,3,3,533,11,Potential Loyalist,False
+591,179,27,134.73,1,3,5,135,9,At Risk,True
+592,1,29,111.71,5,4,3,543,12,Champions,False
+593,177,26,113.74,1,3,3,133,7,At Risk,False
+594,177,27,130.73,1,3,4,134,8,At Risk,False
+595,175,30,117.7,4,4,4,444,12,Champions,False
+596,1,28,96.72,5,4,2,542,11,Champions,False
+597,1,25,99.75,5,3,2,532,10,Potential Loyalist,False
+598,176,22,83.78,3,1,1,311,5,Needs Attention,False
+599,176,19,83.81,3,1,1,311,5,Needs Attention,False
