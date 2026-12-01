@@ -1,5 +1,7 @@
 # Raw Data
 
-   Place your original, unmodified source data here.
+The source data is the **Sakila sample database** for MySQL.
 
-   **Never edit files in this folder.** This is your source of truth.
+Get it from the official Sakila page: https://dev.mysql.com/doc/sakila/en/
+
+Load the schema first, then the data, into a local MySQL server. The database name used here is `sakila`.
