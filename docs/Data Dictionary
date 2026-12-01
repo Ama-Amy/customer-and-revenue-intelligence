@@ -107,3 +107,4 @@ Every dataset used in this project, with its source, grain (what one row means) 
 | `segment` | Customer segment | Eight segments, for example Champions, At Risk (high value) |
 | `top_20pct_customer` | True for the 120 highest spenders | Used for the 26.6% revenue share |
 
+  
