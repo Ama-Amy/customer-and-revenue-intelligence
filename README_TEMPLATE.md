@@ -1,6 +1,7 @@
 # Customer & Revenue Intelligence: Sakila Film Rental Analysis
 > *An end-to-end analysis of a two-store film rental business in SQL, Python, Excel and Power BI, answering where revenue comes from, which customers and categories drive it, and where it leaks through idle stock and late returns.*
 
+![Dashboard](visuals/dashboard.png)
 ---
 
 ## ⚙️ Project Type Flags
