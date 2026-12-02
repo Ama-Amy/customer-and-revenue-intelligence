@@ -375,9 +375,9 @@ Of 4,581 copies, 1 was never rented and 4 were rented once. Almost every copy wa
 **Chiamaka Ijezie**
 Data Analyst
 
-- 🔗 [LinkedIn URL]
-- 💼 [GitHub profile URL]
-- 📧 [Email - optional]
+- 🔗 [[LinkedIn](https://www.linkedin.com/in/chiamaka-vanessa-ijezie-techieuj/)]
+- 💼 [[GitHub profile](https://github.com/Ama-Amy))]
+- 📧 [[Email](vanessaijezie@gmail.com)]
 
 ---
 
