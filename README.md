@@ -4,17 +4,6 @@
 ![Dashboard](visuals/dashboard.png)
 ---
 
-## ⚙️ Project Type Flags
-
-- [ ] SQL Analysis / Querying
-- [ ] Dashboard / Data Visualization
-- [ ] Data Pipeline
-- [ ] Data Cleaning / Wrangling
-- [ ] End-to-End (multiple of the above)
-- [ ] Python
-
----
-
 ## Table of Contents
 1. Project Overview
 2. Objectives
@@ -111,7 +100,6 @@ customer-and-revenue-intelligence/
 └── README.md                 # You are here
 ```
 
-> ⚠️ *Delete folders you didn't use. An empty folder is worse than no folder.*
 > SQL-heavy projects: keep `queries/`. Analysis-only projects: keep `notebooks/`. Both? Keep both.
 
 ---
@@ -133,7 +121,7 @@ customer-and-revenue-intelligence/
 
 1. **Source:** The Sakila sample database in MySQL, loaded locally. It holds 16,044 rentals and 16,044 payments for two stores.
 2. **Ingestion:** Views built on top of the source tables, so the source data is never changed. Results are exported to CSV and read by Excel and Power BI. The notebook reads from MySQL, with a CSV option.
-3. **Cleaning:** Every rental is kept using `LEFT JOIN`s. Missing payments count as $0 (`COALESCE`); 24 rentals have a $0.00 payment. 183 rentals have no return date, so they are left out of late-return rates. A late flag is added when a film comes back after its allowed rental days.
+3. **Cleaning:** Every rental is kept using `LEFT JOINs. Missing payments count as $0 (`COALESCE`); 24 rentals have a $0.00 payment. 183 rentals have no return date, so they are left out of late-return rates. A late flag is added when a film comes back after its allowed rental days.
 4. **Transformation:** A customer view with last rental date, number of rentals and total spend; monthly revenue with month-on-month change; category ranking by revenue and by revenue per rental; times each copy was rented; RFM scores and segments.
 5. **Analysis:** SQL window functions (`LAG()`, `RANK()`), RFM quintile scoring, top-20% revenue share, and control totals compared between SQL and Excel.
 6. **Output:** One-page Power BI dashboard, Excel workbook with three pivot tables, a notebook, and a one-page memo.
