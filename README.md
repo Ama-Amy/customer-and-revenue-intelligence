@@ -147,9 +147,10 @@ customer-and-revenue-intelligence/
 | customer_id | INT | Customer | 130 |
 | store_id | TINYINT | Store holding the copy | 1 |
 
-> **Row count:** 16,044 rows (one per rental)
-> **Date range:** 2005-05-24 – 2006-02-14
-> **Key join / relationship:** rental.inventory_id → inventory.inventory_id, payment.rental_id → rental.rental_id
+- **Row count:** 16,044 rows (one per rental)
+- **Date range:** 2005-05-24 to 2006-02-14
+- **Key join / relationship:** `rental.inventory_id` →
+- `inventory.inventory_id`, `payment.rental_id` → `rental.rental_id`
 
 ### Dataset / Table: v_customer_summary (view)
 
@@ -160,7 +161,7 @@ customer-and-revenue-intelligence/
 | number_of_rentals | INT |Rentals made (Frequency) | 32 |
 | total_spend | DECIMAL | Total revenue from the customer (Monetary) | 118.68|
 
-> **Row count:** 599 rows (one per customer)
+- **Row count:** 599 rows (one per customer)
 
 ### Dataset / Table: rfm_segments (notebook output)
 
@@ -172,7 +173,7 @@ customer-and-revenue-intelligence/
 | segment | VARCHAR | 	Customer segment (eight segments) | At Risk (high value) |
 | top_20pct_customer | 	BOOLEAN | True for the 120 highest spenders | False |
 
-> **Row count:** 599 rows
+- **Row count:** 599 rows
 The rental-level query with the is_late flag (late, punctual, or NULL) is described in the data dictionary.
 ---
 
@@ -361,6 +362,7 @@ Of 4,581 copies, 1 was never rented and 4 were rented once. Almost every copy wa
 ## 14. Author
 
 **Chiamaka Ijezie**
+
 Data Analyst
 
 - 🔗 [[LinkedIn](https://www.linkedin.com/in/chiamaka-vanessa-ijezie-techieuj/)]
@@ -370,4 +372,3 @@ Data Analyst
 ---
 
 *Last updated: December 2026*
-*If this template helped you, consider starring the repository.*
