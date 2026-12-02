@@ -1,93 +1,57 @@
-# [Project Title]
-> *One sentence. What did you analyze, build, or solve - and why does it matter?*
+# Customer & Revenue Intelligence: Sakila Film Rental Analysis
+> *An end-to-end analysis of a two-store film rental business in SQL, Python, Excel and Power BI, answering where revenue comes from, which customers and categories drive it, and where it leaks through idle stock and late returns.*
 
 ---
 
 ## ⚙️ Project Type Flags
-> *Check what applies. This helps reviewers and collaborators understand the nature of the work at a glance. Delete this block before publishing.*
 
-- [ ] Exploratory Data Analysis (EDA)
 - [ ] SQL Analysis / Querying
 - [ ] Dashboard / Data Visualization
-- [ ] Data Pipeline / ETL
-- [ ] Predictive Modelling / Machine Learning
+- [ ] Data Pipeline
 - [ ] Data Cleaning / Wrangling
 - [ ] End-to-End (multiple of the above)
-- [ ] Other: ___________
+- [ ] Python
 
 ---
 
 ## Table of Contents
-1. [Project Overview](#1-project-overview)
-2. [Objectives](#2-objectives)
-3. [Project Scope & Tools](#3-project-scope--tools)
-4. [Repository Structure](#4-repository-structure)
-5. [Data Workflow](#5-data-workflow)
-6. [Data Model & Schema](#6-data-model--schema)
-7. [ERD - Entity Relationship Diagram](#7-erd--entity-relationship-diagram) *(SQL projects)*
-8. [Analysis & Metrics](#8-analysis--metrics)
-9. [Key Insights](#9-key-insights)
-10. [Recommendations](#10-recommendations)
-11. [Assumptions & Limitations](#11-assumptions--limitations)
-12. [Future Enhancements](#12-future-enhancements)
-13. [Deliverables](#13-deliverables)
-14. [Author](#14-author)
+1. Project Overview
+2. Objectives
+3. Project Scope & Tools
+4. Repository Structure
+5. Data Workflow
+6. Data Model & Schema
+7. ERD - Entity Relationship Diagram
+8. Analysis & Metrics
+9. Key Insights
+10. Recommendations
+11. Assumptions & Limitations
+12. Future Enhancements
+13. Deliverables
+14. Author
 
 ---
 
 ## 1. Project Overview
 
-<!--
-  Write 3–5 sentences in plain language.
-  Cover: context → problem → approach → outcome.
-  Read it out loud. If it sounds like a form - rewrite it.
 
-  WHAT GOOD LOOKS LIKE:
-  "A mid-size retail business was seeing inconsistent revenue across
-  its regional stores but couldn't identify the root cause. This project
-  explored 18 months of transaction data across five regions to determine
-  whether underperformance was driven by sales volume, pricing, or return
-  rates. The analysis revealed that one region's gap was almost entirely
-  explained by an unusually high return rate on a single product category -
-  a finding invisible in the company's top-level reporting."
+**Context:** A two-store film rental business wanted to understand its revenue: how it moves over time, which film categories earn the most, how much depends on a few customers, which stock is not being used, and how many rentals come back late. The data comes from the Sakila sample database, which holds rentals and payments from May 2005 to February 2006.
 
-  WHAT TO AVOID:
-  "This project analyzes sales data to find trends and insights."
-  (Too vague. Could describe 10,000 projects. Describes none of them.)
--->
+**Problem Statement:** The owners had raw operational tables but no single view of revenue and customer behaviour, so they could not tell whether performance was driven by the store, the category, the customer mix or the return policy.
 
-**Context:** [The business, research, or personal situation that motivated this project.]
+**Approach:** I built reusable SQL views on top of the source tables, answered the five questions with SQL queries, scored customers by recency, frequency and spend (RFM) in Python, cross-checked the totals in Excel, and presented the results in a one-page Power BI dashboard and a one-page memo.
 
-**Problem Statement:** [The specific question or challenge you were addressing.]
-
-**Approach:** [In 1–2 sentences - how did you tackle it?]
-
-**Outcome:** [What did you produce or discover?]
+**Outcome:** Revenue is $67,406.56 from 16,044 rentals by 599 customers, shared almost evenly by the two stores. Revenue is spread broadly across customers (the top 20% bring 26.6%), idle stock is negligible, and 51.2% of returned rentals came back late, which is the clearest area to act on.
 
 ---
 
 ## 2. Objectives
 
-<!--
-  Write objectives that are specific enough to succeed or fail.
-  Use action-oriented verbs: Identify, Determine, Quantify, Build, Evaluate.
 
-  WHAT GOOD LOOKS LIKE:
-  ✅ "Determine whether customer churn rate correlates with support ticket volume."
-  ✅ "Identify the top three revenue-driving product categories across all regions."
-  ✅ "Build a reproducible pipeline that ingests and cleans daily sales exports."
-
-  WHAT TO AVOID:
-  ❌ "Explore the data."
-  ❌ "Gain insights."
-  ❌ "Understand trends."
-  (These can't fail - which means they can't succeed either.)
--->
-
-- **Primary Objective:** [The main thing you set out to do]
-- **Secondary Objective 1:** [Supporting goal]
-- **Secondary Objective 2:** [Supporting goal]
-- **Secondary Objective 3:** [Remove if not applicable]
+- **Primary Objective:** Quantify where the business's revenue comes from and where it leaks, in a form the owners can act on.
+- **Secondary Objective 1:** Determine how revenue moves by month and store, and identify the highest-earning film categories by total revenue and by revenue per rental.
+- **Secondary Objective 2:** Measure how concentrated revenue is among customers, using the top-20% share and RFM segments.
+- **Secondary Objective 3:** Quantify idle inventory and the late-return rate, and tie three recommendations to those numbers.
 
 > 💡 *Every analysis decision in this project traces back to one of these objectives.*
 
@@ -97,71 +61,52 @@
 
 ### Scope
 
-<!--
-  WHAT GOOD LOOKS LIKE:
-  In Scope: "Transaction-level data for Regions A–E, Jan 2023–Jun 2024.
-             Analysis covers revenue, return rates, and product category performance."
-  Out of Scope: "Customer demographics and marketing spend data were excluded -
-                 demographic data was incomplete for two regions, and marketing
-                 data sits in a separate system outside this engagement."
-
-  WHAT TO AVOID:
-  ❌ Leaving Out of Scope blank. This is the section that protects your credibility.
-     If you don't define the fence, reviewers assume you missed things.
--->
 
 | Dimension | Details |
 |-----------|---------|
-| **In Scope** | [What is included - data sources, time periods, segments] |
-| **Out of Scope** | [What you explicitly excluded - and a brief reason why] |
-| **Time Period** | [Date range of the data or the project itself] |
-| **Granularity** | [Unit of analysis - row-level, daily aggregates, per-user, etc.] |
+| **In Scope** | 	Rentals and payments in the Sakila database for both stores; monthly revenue, category ranking, customer value (top-20% share and RFM), idle inventory and late returns; three recommendations tied to numbers |
+| **Out of Scope** | Editing the source tables (all work is in views and queries); forecasting or predictive modelling; any data outside Sakila, such as costs or marketing spend, which the database does not contain |
+| **Time Period** | 24 May 2005 to 14 February 2006 (rentals are concentrated in May to August 2005, plus a small batch in February 2006) |
+| **Granularity** | One row per rental for revenue and returns; one row per customer for RFM; one row per physical copy for inventory |
 
 ### Tools & Technologies
 
-<!--
-  List only what you actually used on this project.
-  This is not your skills section - it's the project's technical context.
--->
 
 | Category | Tool(s) Used |
 |----------|-------------|
-| Data Storage | [e.g., PostgreSQL, CSV files, BigQuery, S3] |
-| Data Processing | [e.g., Python, R, SQL, Excel, dbt] |
-| Analysis | [e.g., pandas, dplyr, custom SQL queries] |
-| Visualization | [e.g., Matplotlib, Tableau, Power BI, Looker] |
-| Version Control | [e.g., Git / GitHub] |
-| Documentation | [e.g., Markdown, Notion] |
-| Other | [Any additional tools] |
+| Data Storage | MySQL (Sakila sample database), CSV exports |
+| Data Processing | SQL (views, CTEs, window functions), Python |
+| Analysis | 	pandas, NumPy, SQLAlchemy, PyMySQL, Excel pivot tables |
+| Visualization | Power BI, Matplotlib |
+| Version Control | Git / GitHub |
+| Documentation | Markdown |
+| Other | Jupyter (VS Code) |
 
 ---
 
 ## 4. Repository Structure
 
 ```
-[project-root]/
+customer-and-revenue-intelligence/
 │
 ├── data/
-│   ├── raw/                  # Original, unmodified source data - never edited
-│   ├── processed/            # Cleaned and transformed data
-│   └── external/             # Reference data, lookup tables, third-party files
+│   ├── raw/                  # Note on where the Sakila source data comes from
+│   └── processed/            # CSV exports used by Excel and Power BI
 │
-├── notebooks/                # Jupyter, R Markdown, or Colab notebooks
+├── notebooks/                # p1_rfm.ipynb and p1_rfm.html
 │
-├── scripts/                  # Reusable .py, .R, or .sh processing files
+├── queries/
+│   ├── transformations/      # Views and the rental-level query with the late flag
+│   └── final/                # The queries behind the findings
 │
-├── queries/                  # SQL files (retain this folder for SQL-heavy projects)
-│   ├── exploratory/          # Ad-hoc or investigative queries
-│   ├── transformations/      # Cleaning and reshaping logic
-│   └── final/                # Production-ready or presentation queries
+├── reports/                  # p1_report.pbix, p1_report.pdf, p1_analysis.xlsx
 │
-├── reports/                  # Final outputs: PDFs, slide decks, Word docs
+├── visuals/                  # Dashboard and screenshots used in this README
 │
-├── visuals/                  # Exported charts, dashboard screenshots, ERD diagrams
+├── docs/                     # Memo, data dictionary, project notes, references
 │
-├── docs/                     # Data dictionaries, schema notes, reference material
-│
-├── project_metadata.yml      # Machine-readable metadata (optional)
+├── project_metadata.yml      # Machine-readable metadata
+├── requirements.txt          # Python packages
 └── README.md                 # You are here
 ```
 
@@ -172,312 +117,229 @@
 
 ## 5. Data Workflow
 
-<!--
-  Show how data moved through your project - from source to output.
-  Every transformation decision should be traceable here.
-
-  WHAT GOOD LOOKS LIKE:
-  1. Source: "Monthly CSV exports pulled from the internal POS system.
-              Five files, one per region, covering Jan 2023–Jun 2024."
-  2. Ingestion: "Loaded into Python using pandas. Files concatenated into
-                 a single dataframe (approx. 340,000 rows)."
-  3. Cleaning: "Removed 1.2% of rows with null transaction IDs.
-                Standardised date formats across regional files.
-                Resolved product category naming inconsistencies (3 variants → 1)."
-  4. Transformation: "Created a returns_rate field at product-category level.
-                      Aggregated to weekly and regional grain for trend analysis."
-  5. Analysis: "Descriptive statistics, regional comparison, return rate
-                segmentation by product category."
-  6. Output: "Summary report (PDF), annotated notebook, processed CSV."
-
-  WHAT TO AVOID:
-  ❌ "Data was cleaned and analysed." (No chain. No decisions. No trust.)
--->
 
 ```
-[Data Source(s)]
+[Sakila MySQL database]
       ↓
-[Ingestion / Collection Method]
+[SQL views: v_rental_fact, v_customer_summary]
       ↓
-[Cleaning & Transformation]
+[SQL queries + CSV exports]  →  [Python: RFM scoring]
       ↓
-[Analysis / Modelling / Querying]
+[Excel: control totals and pivots]
       ↓
-[Output / Visualisation / Reporting]
+[Power BI dashboard + one-page memo]
 ```
 
-1. **Source:** [Where did the data come from? Format, size, access method.]
-2. **Ingestion:** [How was it brought in?]
-3. **Cleaning:** [What issues did you find and fix?]
-4. **Transformation:** [What new fields, aggregations, or structures did you create?]
-5. **Analysis:** [What methods - statistical, visual, query-based, model-based?]
-6. **Output:** [What form do the results take?]
+1. **Source:** The Sakila sample database in MySQL, loaded locally. It holds 16,044 rentals and 16,044 payments for two stores.
+2. **Ingestion:** Views built on top of the source tables, so the source data is never changed. Results are exported to CSV and read by Excel and Power BI. The notebook reads from MySQL, with a CSV option.
+3. **Cleaning:** Every rental is kept using `LEFT JOIN`s. Missing payments count as $0 (`COALESCE`); 24 rentals have a $0.00 payment. 183 rentals have no return date, so they are left out of late-return rates. A late flag is added when a film comes back after its allowed rental days.
+4. **Transformation:** A customer view with last rental date, number of rentals and total spend; monthly revenue with month-on-month change; category ranking by revenue and by revenue per rental; times each copy was rented; RFM scores and segments.
+5. **Analysis:** SQL window functions (`LAG()`, `RANK()`), RFM quintile scoring, top-20% revenue share, and control totals compared between SQL and Excel.
+6. **Output:** One-page Power BI dashboard, Excel workbook with three pivot tables, a notebook, and a one-page memo.
 
+**Validation:** 16,044 rentals equals 16,044 payments in the source, and revenue of $67,406.56 matches the payment table total. The Excel control totals match SQL exactly: revenue, 16,044 rentals and 599 customers, each with a difference of 0.
+
+![Excel control totals](visuals/excel_control_totals.png)
 ---
 
 ## 6. Data Model & Schema
 
-<!--
-  Define your fields so that someone reading your analysis can follow along
-  without digging through your code.
 
-  WHAT GOOD LOOKS LIKE (one row example):
-  | transaction_id | string | Unique identifier per sales transaction | TXN-00482 |
-  | return_flag    | boolean | Whether the transaction included a return | TRUE |
-  | region_code    | string | Two-letter identifier for store region | "NE" |
-
-  WHAT TO AVOID:
-  ❌ Skipping this section because "the field names are self-explanatory."
-     They're not. Not to a reviewer. Not to you in six months.
-
-  📌 FOR SQL PROJECTS: If you have multiple tables, create one block per table.
-     Describe join keys and relationships here. Your ERD (Section 7) will
-     visualise what this section describes in text.
-
-  📌 FOR NON-SQL PROJECTS: Describe the shape of your dataset informally
-     if a formal schema doesn't apply. Even one paragraph is more helpful than nothing.
--->
-
-### Dataset / Table: `[name]`
+### Dataset / Table: v_rental_fact (view)
 
 | Field Name | Data Type | Description | Example Value |
 |------------|-----------|-------------|---------------|
-| `[field_1]` | [string / int / date / float / boolean] | [What this field represents] | [Non-sensitive example] |
-| `[field_2]` | [string / int / date / float / boolean] | [What this field represents] | [Non-sensitive example] |
-| `[field_3]` | [string / int / date / float / boolean] | [What this field represents] | [Non-sensitive example] |
+| rental_id | INT | Unique rental | 1 |
+| rental_date | DATETIME | When the film was rented | 2005-05-24 22:53:30|
+| return_date | DATETIME | When it came back; NULL if not returned | 2005-05-26 22:04:30 |
+| amount | DECIMAL(5,2) | Payment in US dollars; 0 if none | 2.99 |
+| film_title, category | VARCHAR | Film and its genre | Family |
+| rental_duration | TINYINT | Days allowed before the film is late | 7 |
+| customer_id | INT | Customer | 130 |
+| store_id | TINYINT | Store holding the copy | 1 |
 
-> **Row count (approx.):** [X rows]
-> **Date range:** [Start] – [End]
-> **Key join / relationship:** [e.g., `orders.customer_id` → `customers.id`]
+> **Row count:** 16,044 rows (one per rental)
+> **Date range:** 2005-05-24 – 2006-02-14
+> **Key join / relationship:** rental.inventory_id → inventory.inventory_id, payment.rental_id → rental.rental_id
 
-*Add additional table blocks as needed for multi-table projects.*
+### Dataset / Table: v_customer_summary (view)
 
+| Field Name | Data Type | Description | Example Value |
+|------------|-----------|-------------|---------------|
+|customer_id | INT | Customer key | 1 |
+| last_rental_date | DATETIME | Most recent rental (Recency) | 2005-08-22 20:03:46|
+| number_of_rentals | INT |Rentals made (Frequency) | 32 |
+| total_spend | DECIMAL | Total revenue from the customer (Monetary) | 118.68|
+
+> **Row count:** 599 rows (one per customer)
+
+### Dataset / Table: rfm_segments (notebook output)
+
+| Field Name | Data Type | Description | Example Value |
+|------------|-----------|-------------|---------------|
+|customer_id | INT | Customer key | 1 |
+| r_score, f_score, m_score | INT | Score from 1 to 5, where 5 is best | 1, 5, 4|
+| RFM_total | INT | The three scores added together | 10 |
+| segment | VARCHAR | 	Customer segment (eight segments) | At Risk (high value) |
+| top_20pct_customer | 	BOOLEAN | True for the 120 highest spenders | False |
+
+> **Row count:** 599 rows
+The rental-level query with the is_late flag (late, punctual, or NULL) is described in the data dictionary.
 ---
 
 ## 7. ERD - Entity Relationship Diagram
-### *(Primarily for SQL Projects - remove this section if not applicable)*
+### The tables from the Sakila database that the views are built on:
 
-<!--
-  An ERD shows how your tables connect to each other visually.
-  It is the fastest way for a reviewer to understand the data structure
-  of a SQL project without reading every query.
 
-  HOW TO INCLUDE YOUR ERD:
-  Option A - Image embed (most common):
-    Export your ERD from dbdiagram.io, DBeaver, Lucidchart, or similar.
-    Save to /visuals/erd.png and reference it below.
-
-  Option B - dbdiagram.io code block (version-controllable):
-    Paste your schema definition code directly in the fenced block below.
-    Anyone can paste it into dbdiagram.io to regenerate the visual.
-
-  Option C - Mermaid diagram (renders natively in GitHub):
-    Use the mermaid code block syntax below.
-    GitHub will render this as a diagram automatically.
-
-  PICK ONE. Don't use all three. Delete the options you don't use.
--->
-
-### Option A - Embedded Image
-![ERD Diagram](visuals/erd.png)
-*[Brief caption: e.g., "Three-table schema - orders, customers, and products joined on shared IDs."]*
-
----
-
-### Option B - dbdiagram.io Schema Definition
-```
-Table orders {
-  order_id    int     [pk]
-  customer_id int     [ref: > customers.customer_id]
-  product_id  int     [ref: > products.product_id]
-  order_date  date
-  amount      float
-}
-
-Table customers {
-  customer_id int  [pk]
-  region_code string
-  signup_date date
-}
-
-Table products {
-  product_id   int    [pk]
-  category     string
-  unit_price   float
-}
-```
-*Paste this into [dbdiagram.io](https://dbdiagram.io) to view the visual.*
-
----
-
-### Option C - Mermaid Diagram *(renders on GitHub)*
 ```mermaid
 erDiagram
-    ORDERS {
-        int order_id PK
-        int customer_id FK
-        int product_id FK
-        date order_date
-        float amount
-    }
-    CUSTOMERS {
+    CUSTOMER {
         int customer_id PK
-        string region_code
-        date signup_date
+        int store_id FK
+        string first_name
+        string last_name
     }
-    PRODUCTS {
-        int product_id PK
-        string category
-        float unit_price
+    STORE {
+        int store_id PK
     }
-    ORDERS ||--o{ CUSTOMERS : "placed by"
-    ORDERS ||--o{ PRODUCTS : "contains"
+    RENTAL {
+        int rental_id PK
+        int inventory_id FK
+        int customer_id FK
+        datetime rental_date
+        datetime return_date
+    }
+    PAYMENT {
+        int payment_id PK
+        int rental_id FK
+        int customer_id FK
+        decimal amount
+    }
+    INVENTORY {
+        int inventory_id PK
+        int film_id FK
+        int store_id FK
+    }
+    FILM {
+        int film_id PK
+        string title
+        int rental_duration
+        decimal rental_rate
+    }
+    FILM_CATEGORY {
+        int film_id PK, FK
+        int category_id PK, FK
+    }
+    CATEGORY {
+        int category_id PK
+        string name
+    }
+    CUSTOMER ||--o{ RENTAL : places
+    RENTAL ||--o| PAYMENT : "paid by"
+    INVENTORY ||--o{ RENTAL : "rented as"
+    FILM ||--o{ INVENTORY : "stocked as"
+    STORE ||--o{ INVENTORY : holds
+    STORE ||--o{ CUSTOMER : "home of"
+    FILM ||--o{ FILM_CATEGORY : "tagged in"
+    CATEGORY ||--o{ FILM_CATEGORY : groups
 ```
-
 ---
 
 **Table Relationships Summary:**
 
 | Relationship | Join Key | Type |
 |-------------|----------|------|
-| `orders` → `customers` | `customer_id` | Many-to-One |
-| `orders` → `products` | `product_id` | Many-to-One |
-| [Add rows as needed] | | |
+| `rental` → `customer` | `customer_id` | Many-to-One |
+| `rental` → `inventory` | `inventory_id` | Many-to-One |
+| `payment` → `rental` | `rental_id` | One-to-One |
+| `inventory` → `film`, `store` | `film_id`, `store_id` | Many-to-One |
+| `film_category` → `film`, `category` | `film_id`, `category_id` | Many-to-One |
 
 ---
 
 ## 8. Analysis & Metrics
 
-<!--
-  Explain what you measured and how - before you share what you found.
-
-  WHAT GOOD LOOKS LIKE:
-  Metric: "Customer Return Rate"
-  Definition: "Number of transactions flagged as returns divided by total
-               transactions, calculated at product-category and regional grain."
-  Why It Matters: "Return rate - not sales volume - was hypothesised to
-                  explain regional revenue gaps. This metric tests that hypothesis."
-
-  WHAT TO AVOID:
-  ❌ Defining a metric only in code: SUM(returns) / COUNT(transaction_id)
-     That's an implementation. Write the plain-language definition here.
-     Both belong in your project - the definition in the README,
-     the implementation in the code.
--->
 
 ### Analytical Approach
 
-[Describe how you approached the analysis. Were you exploring patterns? Testing a hypothesis? Building and validating a pipeline? Be honest about your method - exploratory work is valid, just call it that.]
+The work answers five set questions, so it is a descriptive analysis rather than a hypothesis test. Each question has a SQL query or notebook step, and the results are cross-checked in Excel and shown in Power BI. The statistical content is descriptive (totals, rates, ranks and shares), with RFM scoring used to segment customers.
 
 ### Key Metrics Defined
 
 | Metric | Plain-Language Definition | Why It Matters |
 |--------|--------------------------|----------------|
-| `[Metric 1]` | [What it measures, in one sentence] | [What decision or question it answers] |
-| `[Metric 2]` | [What it measures, in one sentence] | [What decision or question it answers] |
-| `[Metric 3]` | [What it measures, in one sentence] | [What decision or question it answers] |
+| Revenue | Sum of payment amounts in US dollars | The anchor figure all other metrics are checked against |
+| Revenue per rental | Revenue divided by number of rentals, by category | Separates categories that earn through volume from those that earn per rental |
+| Month-on-month change | Percentage change in a store's monthly revenue versus the previous month | Shows seasonality and peaks |
+| Top-20% revenue share | Share of revenue from the 20% highest-spending customers | Tests whether the business depends on a few big spenders |
+| RFM segment | Customer group from Recency, Frequency and Monetary scores (1 to 5) | Finds customers worth rewarding or winning back |
+| Late-return rate | Rentals returned after rental date plus allowed days, divided by rentals with a return date | Measures whether the return policy works |
+| Times rented | Number of rentals per physical copy | Finds idle stock |
+
 
 ### Methods Used
 
-- [e.g., Descriptive statistics - distribution, central tendency, outlier detection]
-- [e.g., Trend analysis across [time period]]
-- [e.g., Segmentation / group comparison by [dimension]]
-- [e.g., Correlation analysis between [variable A] and [variable B]]
-- [e.g., SQL window functions for [specific aggregation]]
-- [e.g., Custom aggregation or transformation logic in [tool]]
+- Trend analysis of monthly revenue by store, with SQL `LAG()` for month-on-month change.
+- Category ranking with SQL `RANK()` by revenue and by revenue per rental.
+- Customer concentration with a cumulative revenue curve and the top-20% share.
+- RFM scoring in Python using equal-sized quintiles (recency reversed so recent scores high), then rule-based segments.
+- Control totals compared between SQL and Excel, with three Excel pivot tables (month × store, revenue per customer, revenue by category).
+
+![Excel pivot tables](visuals/excel_pivots.png)
 
 ---
 
 ## 9. Key Insights
 
-<!--
-  Findings + implications. Not just what happened - what it means.
+**Insight 1: Both stores perform almost identically, and the pattern is seasonal, not store-specific.**
+Store 1 earned $33,679.79 and store 2 $33,726.77. Both peaked in July 2005 ($14,308.66 and $14,060.25) and fell in August (-16.6% and -13.7%). February 2006 is a tiny batch ($243.10 and $271.08), so its -98% change is a data artefact. Timing matters more than which store.
 
-  WHAT GOOD LOOKS LIKE:
-  ✅ "Return rates, not sales volume, explain Region A's underperformance.
-      Region A's return rate on home goods was 34% - more than double the
-      company average. Revenue was not lost at the point of sale; it was
-      lost post-sale through refunds. This points to a fulfilment or
-      product quality issue specific to that region, not a demand problem."
+![Monthly revenue by store](visuals/sql_monthly_revenue.png)
 
-  WHAT TO AVOID:
-  ❌ "Region A had lower revenue than other regions in Q4."
-     (That's an observation. It describes what happened.
-      An insight says what it means and where to look next.)
+**Insight 2: Revenue rank and revenue per rental tell different stories.**
+Sports leads on revenue ($5,314.21 from 1,179 rentals) but is third per rental ($4.51). Comedy is first per rental ($4.66) but fifth on revenue. Animation is third on revenue but 12th per rental ($3.99), and Action is 13th per rental ($3.94). Some categories earn mainly through volume, so promotion could shift toward the higher-yield ones.
 
-  Aim for 3–6 insights. Quality over quantity.
--->
+![Category ranking](visuals/sql_category_rank.png)
 
-**Insight 1: [Short descriptive headline]**
-[What you found + what it suggests. One short paragraph.]
+**Insight 3: Revenue is spread broadly across customers, and a high-value group is slipping away.**
+The top 20% of customers (120 of 599) bring $17,951.35, or 26.6% of revenue, and the biggest single customer spent $221.55. By RFM segment, Champions (111 customers) bring 21.9% of revenue, and "At Risk (high value)" customers (86) bring another 17.1%. The business does not depend on a few big spenders, but the at-risk group is worth winning back.
 
-**Insight 2: [Short descriptive headline]**
-[What you found + what it suggests.]
+![Revenue concentration curve](visuals/top20_revenue_curve.png)
 
-**Insight 3: [Short descriptive headline]**
-[What you found + what it suggests.]
+![RFM segments](visuals/rfm_segments_chart.png)
 
-**Insight 4 (if applicable): [Short descriptive headline]**
-[What you found + what it suggests.]
+**Insight 4: Idle stock is not a problem.**
+Of 4,581 copies, 1 was never rented and 4 were rented once. Almost every copy was rented 2 to 5 times, so there is little stock to clear.
+
+**Insight 5: Late returns are the clearest leak, and they are a policy issue rather than a store issue.**
+51.2% of returned rentals were late (8,121 of 15,861). It barely differs by store (51.6% vs 50.8%) but varies by category, from 55.7% for Sports to 42.7% for Travel. Because both stores behave the same, the rental period or late fee is the place to look.
 
 ---
 
 ## 10. Recommendations
 
-<!--
-  Action-oriented. Addressed to a real audience.
-  Tied explicitly to the insight that supports each one.
-
-  WHAT GOOD LOOKS LIKE:
-  Priority: High
-  Recommendation: "Conduct a fulfilment audit for home goods deliveries
-                   in Region A - specifically investigating whether returns
-                   correlate with a particular warehouse, carrier, or SKU batch."
-  Based On: Insight 1 - return rate anomaly in Region A
-  Owner: Operations / Supply Chain team
-
-  WHAT TO AVOID:
-  ❌ "Improve the return rate."
-     (Not actionable. Doesn't say who, how, or where to start.)
-  ❌ "Further analysis is needed."
-     (This is a placeholder, not a recommendation.)
--->
-
 | Priority | Recommendation | Based On | Suggested Owner |
 |----------|---------------|----------|-----------------|
-| High | [Specific, actionable step] | [Insight it comes from] | [Who should act] |
-| Medium | [Specific, actionable step] | [Insight it comes from] | [Who should act] |
-| Low | [Exploratory or longer-term suggestion] | [Insight it comes from] | [Who should act] |
-
+| High | Review the rental period and late fee, starting with Sports, Comedy and New (55 to 56% late), since over half of returns are late | Insight 5 | Store operations / management |
+| Medium | Run a win-back offer for the 86 "At Risk (high value)" customers, who bring 17.1% of revenue, alongside a broad loyalty offer | Insight 3 | Marketing / store managers |
+| Low | Shift promotion toward high-yield categories: Comedy ($4.66 per rental) and New ($4.63) over Animation ($3.99) and Action ($3.94) | Insight 2 | Merchandising / purchasing |
 ---
 
 ## 11. Assumptions & Limitations
 
-<!--
-  WHAT GOOD LOOKS LIKE:
-  Assumption: "Transaction records were assumed to be complete for all five regions.
-               No validation was performed against source system record counts."
-  Limitation: "The analysis cannot distinguish between returns initiated by
-               the customer vs. returns initiated by the business (e.g., recalls).
-               If business-initiated returns are concentrated in Region A, the
-               return rate finding may reflect a policy decision, not a quality issue."
-
-  WHAT TO AVOID:
-  ❌ Leaving this section blank or writing "None known."
-     Every project has limitations. Documenting them is a sign of
-     analytical maturity - not a confession of failure.
--->
-
 ### Assumptions
-- [What did you treat as true without being able to verify?]
-- [What simplifications did you make for scope or feasibility?]
-- [What domain rules or definitions did you accept as given?]
+- Revenue is the payment amount in US dollars.
+- A rental is late when it is returned after the rental date plus the film's allowed days (`rental_duration`).
+- RFM recency is measured from 15 February 2006, one day after the last rental in the data.
+- The Sakila data is accepted as complete; 16,044 rentals match 16,044 payments.
 
 ### Limitations
-- [What gaps exist in the data?]
-- [What analysis was out of scope but could affect interpretation?]
-- [What would a more rigorous version of this project include?]
-- [Are there known biases in the data source or collection method?]
+- Sakila is a sample database, so results describe this dataset, not a real business.
+- The data covers May to August 2005 plus a small batch in February 2006, so trends beyond summer 2005 cannot be read from it.
+- 183 rentals have no return date and are left out of late-return rates.
+- Recency is lumpy: most customers last rented in August 2005 or in the February 2006 batch (median 176 days), so the recency score separates two groups more than it ranks a gradual range.
+- The database has no cost or margin data, so profitability cannot be measured.
+- Segment results depend on the quintile cut-offs and rules chosen.
 
 > *The goal here is pre-emptive Q&A. What would a thoughtful skeptic push back on? Document the answer here, before they ask.*
 
@@ -485,46 +347,38 @@ erDiagram
 
 ## 12. Future Enhancements
 
-<!--
-  WHAT GOOD LOOKS LIKE:
-  ✅ "Automate the monthly data pull from the POS export folder using
-      a scheduled Python script, replacing the current manual process."
-  ✅ "Expand the return rate analysis to include carrier-level data,
-      which was unavailable in this dataset but exists in the logistics system."
-
-  WHAT TO AVOID:
-  ❌ "Add a machine learning model."
-     (Vague, and disconnected from the actual findings of this project.)
-  ❌ Listing aspirational features that don't follow logically from the work.
--->
-
-- [ ] [Enhancement 1 - specific and traceable to a real gap in this project]
-- [ ] [Enhancement 2]
-- [ ] [Enhancement 3]
-- [ ] [Enhancement 4]
-
+- [ ] Add a revenue forecast by store and category.
+- [ ] Test the late-return findings against late-fee income to see whether late returns earn or cost money.
+- [ ] Compare RFM segments against actual repeat behaviour.
+- [ ] Connect the dashboard to a live database instead of CSV exports.
 ---
 
 ## 13. Deliverables
 
 | Deliverable | Description | Location |
 |-------------|-------------|----------|
-| [Name] | [What it contains] | [`/path/to/file`] |
-| [Name] | [What it contains] | [`/path/to/file`] |
-| [Name] | [What it contains] | [`/path/to/file`] |
+| Memo | One-page summary with answers and recommendations | [`docs/p1_memo.pdf`](docs/p1_memo.pdf) |
+| Data dictionary | Every dataset, with source, grain and columns | [`docs/data_dictionary.md`](docs/data_dictionary.md) |
+| Project notes | Decisions made, problems found and fixes | [`docs/project_notes.md`](docs/project_notes.md) |
+| SQL queries | Views and the queries behind the findings | [`queries/`](queries/) |
+| Notebook | RFM scoring, segments and the top-20% share | [`notebooks/p1_rfm.ipynb`](notebooks/p1_rfm.ipynb) |
+| Excel workbook | Control totals and three pivot tables | [`reports/p1_analysis.xlsx`](reports/p1_analysis.xlsx) |
+| Power BI report | One-page dashboard (and PDF export) | [`reports/p1_report.pbix`](reports/p1_report.pbix) |
+| Processed data | CSV exports, including `rfm_segments.csv` | [`data/processed/`](data/processed/) |
+
 
 ---
 
 ## 14. Author
 
-**[Your Name]**
-[Your role or title - current or target]
+**Chiamaka Ijezie**
+Data Analyst
 
 - 🔗 [LinkedIn URL]
-- 💼 [Portfolio or GitHub profile URL]
+- 💼 [GitHub profile URL]
 - 📧 [Email - optional]
 
 ---
 
-*Last updated: [Month YYYY]*
+*Last updated: December 2026*
 *If this template helped you, consider starring the repository.*
