@@ -286,9 +286,8 @@ The work answers five set questions, so it is a descriptive analysis rather than
 - RFM scoring in Python using equal-sized quintiles (recency reversed so recent scores high), then rule-based segments.
 - Control totals compared between SQL and Excel, with three Excel pivot tables (month × store, revenue per customer, revenue by category).
 
-![Excel pivot tables](visuals/excel_category_revenue.png)
-![Excel pivot tables](visuals/excel_monthly_revenue_by_store.png)
-
+!![Excel pivot tables](visuals/excel_category_revenue.png)
+!![Excel pivot tables](visuals/excel_monthly_revenue_by_store.png)
 ---
 
 ## 9. Key Insights
