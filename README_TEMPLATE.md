@@ -140,7 +140,7 @@ customer-and-revenue-intelligence/
 
 **Validation:** 16,044 rentals equals 16,044 payments in the source, and revenue of $67,406.56 matches the payment table total. The Excel control totals match SQL exactly: revenue, 16,044 rentals and 599 customers, each with a difference of 0.
 
-![Excel control totals](visuals/excel_control_totals_reconcilation.png)
+![Excel control totals](visuals/excel_control_totals_reconciliation.png)
 ---
 
 ## 6. Data Model & Schema
