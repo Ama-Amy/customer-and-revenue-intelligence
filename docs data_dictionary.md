@@ -1,3 +1,4 @@
+## Data Dictionary
 Every dataset used in this project, with its source, grain (what one row means) and columns. Types are the MySQL types in the Sakila database; CSV exports store them as text or numbers.
 
 ## Source: Sakila tables used
