@@ -140,7 +140,7 @@ customer-and-revenue-intelligence/
 
 **Validation:** 16,044 rentals equals 16,044 payments in the source, and revenue of $67,406.56 matches the payment table total. The Excel control totals match SQL exactly: revenue, 16,044 rentals and 599 customers, each with a difference of 0.
 
-![Excel control totals](visuals/excel_control_totals.png)
+![Excel control totals](visuals/excel_control_totals_reconcilation.png)
 ---
 
 ## 6. Data Model & Schema
@@ -286,7 +286,8 @@ The work answers five set questions, so it is a descriptive analysis rather than
 - RFM scoring in Python using equal-sized quintiles (recency reversed so recent scores high), then rule-based segments.
 - Control totals compared between SQL and Excel, with three Excel pivot tables (month × store, revenue per customer, revenue by category).
 
-![Excel pivot tables](visuals/excel_pivots.png)
+![Excel pivot tables](visuals/excel_category_revenue.png)
+![Excel pivot tables](visuals/excel_monthly_revenue_by_store.png)
 
 ---
 
@@ -295,7 +296,7 @@ The work answers five set questions, so it is a descriptive analysis rather than
 **Insight 1: Both stores perform almost identically, and the pattern is seasonal, not store-specific.**
 Store 1 earned $33,679.79 and store 2 $33,726.77. Both peaked in July 2005 ($14,308.66 and $14,060.25) and fell in August (-16.6% and -13.7%). February 2006 is a tiny batch ($243.10 and $271.08), so its -98% change is a data artefact. Timing matters more than which store.
 
-![Monthly revenue by store](visuals/sql_monthly_revenue.png)
+![Monthly revenue by store](visuals/sql_monthly_revenue.png1)
 
 **Insight 2: Revenue rank and revenue per rental tell different stories.**
 Sports leads on revenue ($5,314.21 from 1,179 rentals) but is third per rental ($4.51). Comedy is first per rental ($4.66) but fifth on revenue. Animation is third on revenue but 12th per rental ($3.99), and Action is 13th per rental ($3.94). Some categories earn mainly through volume, so promotion could shift toward the higher-yield ones.
